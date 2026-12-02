@@ -1,0 +1,9 @@
+data/
+models/*.onnx
+models/*.pt
+models/*.json
+models/*.gz
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

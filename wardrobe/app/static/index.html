@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f1d1a">
+<title>My Wardrobe</title>
+<link rel="manifest" href="/static/manifest.json">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand">My Wardrobe</a>
+  <nav class="desk-nav">
+    <a href="#/" data-nav="home">Wardrobe</a>
+    <a href="#/photo" data-nav="photo">Search by photo</a>
+    <a href="#/add" data-nav="add" class="btn primary small">+ Add item</a>
+  </nav>
+</header>
+<main id="view"></main>
+<nav class="tabbar">
+  <a href="#/" data-nav="home"><span>👚</span>Wardrobe</a>
+  <a href="#/add" data-nav="add" class="add"><span>＋</span>Add</a>
+  <a href="#/photo" data-nav="photo"><span>📷</span>Photo search</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

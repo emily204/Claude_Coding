@@ -1,0 +1,7 @@
+# Only needed ONCE, to convert the CLIP weights to ONNX (python setup_model.py).
+# The running app does not need torch.
+torch
+open_clip_torch
+onnx
+onnxscript
+onnxruntime

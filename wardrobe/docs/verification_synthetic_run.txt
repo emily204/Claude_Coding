@@ -1,0 +1,37 @@
+model: open_clip ViT-B-16 laion400m_e32
+catalog: 15 items, each saved with its listing photo
+
+=== Garment IS in the catalog (search with the separately taken photo) ===
+black_blazer                 rank 1  own=0.709 [strong]  top3: black_blazer 0.709, black_denim_jacket 0.682, brown_leather 0.629
+black_bomber                 rank 1  own=0.773 [strong]  top3: black_bomber 0.773, black_denim_jacket 0.744, black_long_leather 0.738
+black_crop_leather_gold      rank 1  own=0.612 [possible]  top3: black_crop_leather_gold 0.612, black_crop_leather_silver 0.603, black_bomber 0.573
+black_crop_leather_silver    rank 1  own=0.790 [strong]  top3: black_crop_leather_silver 0.790, black_crop_leather_gold 0.754, black_bomber 0.713
+black_denim_jacket           rank 1  own=0.680 [possible]  top3: black_denim_jacket 0.680, black_crop_leather_silver 0.637, black_long_leather 0.636
+black_long_leather           rank 2  own=0.713 [strong]  top3: black_crop_leather_silver 0.715, black_long_leather 0.713, black_crop_leather_gold 0.707
+black_puffer                 rank 3  own=0.633 [possible]  top3: black_bomber 0.648, black_denim_jacket 0.634, black_puffer 0.633
+black_trousers               rank 1  own=0.600 [weak]  top3: black_trousers 0.600, blue_jeans 0.552, black_blazer 0.482
+blue_jeans                   rank 1  own=0.727 [strong]  top3: blue_jeans 0.727, black_trousers 0.586, red_dress 0.446
+brown_leather                rank 1  own=0.549 [weak]  top3: brown_leather 0.549, ivory_cardigan 0.494, black_crop_leather_gold 0.450
+cream_rib_sweater            rank 1  own=0.539 [weak]  top3: cream_rib_sweater 0.539, ivory_cardigan 0.535, navy_sweater 0.499
+ivory_cardigan               rank 1  own=0.651 [possible]  top3: ivory_cardigan 0.651, black_blazer 0.572, brown_leather 0.554
+navy_sweater                 rank 1  own=0.666 [possible]  top3: navy_sweater 0.666, cream_rib_sweater 0.606, black_blazer 0.556
+red_dress                    rank 1  own=0.704 [strong]  top3: red_dress 0.704, ivory_cardigan 0.389, blue_jeans 0.362
+white_sneakers               rank 1  own=0.623 [possible]  top3: white_sneakers 0.623, ivory_cardigan 0.415, red_dress 0.413
+
+top-1: 13/15   top-3: 15/15   mean reciprocal rank: 0.922
+
+own-garment similarity: min 0.539  median 0.666  max 0.790
+
+=== Garment is NOT in the catalog ===
+green_trench                 top sim 0.571  weak=True  banner='No close match. The garment may not be in your catalog — the items below are only the most similar looking.'
+                             nearest: black_blazer 0.571[weak], brown_leather 0.571[weak], black_denim_jacket 0.560[weak]
+olive_puffer_vest            top sim 0.573  weak=True  banner='No close match. The garment may not be in your catalog — the items below are only the most similar looking.'
+                             nearest: ivory_cardigan 0.573[weak], brown_leather 0.566[weak], black_blazer 0.541[weak]
+yellow_dress                 top sim 0.576  weak=True  banner='No close match. The garment may not be in your catalog — the items below are only the most similar looking.'
+                             nearest: red_dress 0.576[weak], ivory_cardigan 0.359[weak], blue_jeans 0.335[weak]
+
+absent-garment best similarity: max 0.576
+suggested WARDROBE_POSSIBLE ~ 0.60 (just above the best look-alike seen for a garment you don't own); WARDROBE_STRONG ~ 0.67 (median same-garment score)
+  -> would flag 2/15 of your real matches as weak
+
+score bands in use: strong >= 0.7, possible >= 0.6, otherwise weak
